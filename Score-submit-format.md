@@ -1,7 +1,7 @@
 # Submit format
 ### GET
 * **score**: See below (WIP) 
-* **password**: User's password in MD5
+* **pass**: User's password in MD5
 
 ### GET score format
 1. MD5 of map
