@@ -3,6 +3,9 @@
 * **score**: See below (WIP) 
 * **pass**: User's password in MD5
 
+### POST (file)
+* **score**: Binary replay data
+
 ### GET score format
 1. MD5 of map
 2. Username
